@@ -1,7 +1,4 @@
-from pathlib import Path
-
 from fastapi import FastAPI, Query
-from fastapi.staticfiles import StaticFiles
 
 from ml import models
 
@@ -63,8 +60,4 @@ def dashboard(
     }
 
 
-app.mount(
-    "/",
-    StaticFiles(directory=Path(__file__).resolve().parent / "dist", html=True),
-    name="frontend",
-)
+app.frontend("/", directory="dist")
