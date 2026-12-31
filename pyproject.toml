@@ -1,3 +1,13 @@
+[project]
+name = "arrakis-pulse-ai"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi==0.115.6",
+    "numpy==2.2.1",
+    "scikit-learn==1.6.1",
+]
+
 [tool.vercel]
 entrypoint = "main:app"
 

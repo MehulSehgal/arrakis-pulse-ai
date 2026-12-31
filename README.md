@@ -23,8 +23,9 @@ Open <http://127.0.0.1:8000>. The FastAPI app serves both the frontend and the
 Import this repository as a Vercel project and keep the project root at the
 repository root. The included configuration selects Vercel's FastAPI framework
 preset, pins Python 3.12, and builds the Vite frontend using the root
-`package-lock.json`. Vercel installs Python dependencies from `requirements.txt`;
-no environment variables are required.
+`package-lock.json`. Python dependencies are declared in `pyproject.toml` for
+Vercel and mirrored in `requirements.txt` for local pip installs. No environment
+variables are required.
 
 After deployment, open the site and check `/api/dashboard` for the dashboard
 JSON response.
