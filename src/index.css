@@ -1,0 +1,5 @@
+@import "tailwindcss";
+body{background:#eadfca;color:#182842;font-family:Figtree,sans-serif}
+h1,h2{font-family:Fraunces,serif}
+h2{font-size:1.35rem;margin-bottom:.75rem}
+input[type=range]{width:100%;accent-color:#b84f17}
